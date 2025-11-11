@@ -9,7 +9,7 @@ class Place {
   final String state;
   final String category;
   final String description;
-  final String imageUrl; // Note: We rename 'image_url' to 'imageUrl'
+  final String imageUrl;
   final double latitude;
   final double longitude;
   final String contact;
@@ -35,7 +35,6 @@ class Place {
       state: json['state'],
       category: json['category'],
       description: json['description'],
-      // We read from 'image_url' and save it to our 'imageUrl' variable
       imageUrl: json['image_url'],
       latitude: (json['latitude'] as num).toDouble(),
       longitude: (json['longitude'] as num).toDouble(),
